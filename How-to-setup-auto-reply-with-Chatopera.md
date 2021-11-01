@@ -4,6 +4,8 @@
 * 支持使用配置文件，设置每个 GitHub Project 的知识库，回答常见问题。
 
 
+## 前提准备
+
 假设您的项目已经配置到了 [config-projects](https://github.com/kaiyuanshe/osschat/tree/main/src/config-projects) 目录下，这个文件夹包含 OSSChat 集成的 GitHub Repos。
 
 比如这个文件 [chatopera.ts](https://github.com/kaiyuanshe/osschat/blob/main/src/config-projects/chatopera.ts)
