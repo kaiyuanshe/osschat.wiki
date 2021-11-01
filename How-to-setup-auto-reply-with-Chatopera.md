@@ -36,9 +36,7 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 每个 config-projects 里的文件，比如 `chatopera.ts` 的 FAQs 配置文件，在文件夹 [faqs](https://github.com/kaiyuanshe/osschat/tree/main/faqs) 下。
 `chatopera.ts` 对应 `chatopera.faqs.yml`，及配置文件名要符合 `xxx.faqs.yml` 个格式，`xxx` 代表 `config-projects` 下使用的组织标识。
 
-![image](https://user-images.githubusercontent.com/3538629/139670285-30ea00aa-c305-4461-88fe-7ec2fdd86308.png)
-
-
+![image](https://user-images.githubusercontent.com/3538629/139670533-7bf96bf5-cc44-4733-abd6-3a38826e59bc.png)
 
 `chatopera.faqs.yml` 文件的格式内容如下：
 
