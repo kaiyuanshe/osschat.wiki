@@ -21,6 +21,10 @@
 将您的项目通过这种形式配置到 config-projects 是使用 BOT 自动回复功能的前提条件，关于怎么配置进 config-projects，可以参考[文档](https://github.com/kaiyuanshe/osschat/wiki/How-to-use-osschat)。
 
 
+## 添加微信机器人
+
+目前，自动回复的机器人的微信 ID 是 `osschat7`，请确保这个机器人在您的微信群里。
+
 ## FAQs 知识库
 
 FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@chatroom` 对应的微信群，设定问答对。
@@ -28,9 +32,9 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 
 ### 增加配置文件
 每个 config-projects 里的文件，比如 `chatopera.ts` 的 FAQs 配置文件，在文件夹 [faqs](https://github.com/kaiyuanshe/osschat/tree/main/faqs) 下。
-`chatopera.ts` 对应 `chatopera.yml`。
+`chatopera.ts` 对应 `chatopera.faqs.yml`，及配置文件名要符合 `xxx.faqs.yml` 个格式，`xxx` 代表 `config-projects` 下使用的组织标识。
 
-`chatopera.yml` 文件的格式内容如下：
+`chatopera.faqs.yml` 文件的格式内容如下：
 
 ![image](https://user-images.githubusercontent.com/3538629/139658637-4164dc5a-daa8-4e98-bc8c-230d772fcada.png)
 
@@ -54,10 +58,12 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 | answers | 是 | 有且只有一个答案，目前尚未支持多答案，答案内容仅支持使用文本 |
 | extends | 否 | 扩展问，和问题相似的问法，支持多个 |
 
+### 发布 FAQs 问答对到 OSSChat 实例
+就是更新到生产环境，那么需要重新的用最新的代码启动 OSSChat，每次重启时，会自动的检测 `faqs` 文件夹的变化，完成问答对的`增加, 更新，删除`。
+如果您使用 OSSChat 云服务，将 faqs.yml 提交到您的 GitHub 仓库并提交 PR 到 [kaiyuanshe/osschat](https://github.com/kaiyuanshe/osschat/)。
 
+然后，您的目标的微信群，就可以支持机器人自动回复了。
 
-
-TODO @mukaiu
 
 ## References
 
