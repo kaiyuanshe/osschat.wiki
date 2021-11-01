@@ -67,6 +67,17 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 然后，您的目标的微信群，就可以支持机器人自动回复了。
 
 
+### 文件配置错误说明
+
+如果 faqs.yml 文件格式有问题：
+
+- 一条问答对格式错误：将会跳过该问答对
+- 文件不符合 YML 语法：将会跳过该文件
+
+所以，在提交前和 Review 阶段，要检查文件格式。
+
+格式错误不会导致 OSSChat 启动问题，实例会正常启动。
+
 ## References
 
 * [If you want to learn how the bot works, just check out Chatbot Skills Metadata](https://github.com/chatopera/chatbot-samples/tree/master/projects/OSSChatBot)
