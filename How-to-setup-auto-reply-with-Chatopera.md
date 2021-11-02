@@ -36,7 +36,17 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 每个 config-projects 里的文件，比如 `chatopera.ts` 的 FAQs 配置文件，在文件夹 [faqs](https://github.com/kaiyuanshe/osschat/tree/main/faqs) 下。
 `chatopera.ts` 对应 `chatopera.faqs.yml`，及配置文件名要符合 `xxx.faqs.yml` 个格式，`xxx` 代表 `config-projects` 下使用的组织标识。
 
+* 文件映射
+
 ![image](https://user-images.githubusercontent.com/3538629/139670807-765d2f11-dd67-4be7-959a-b1ca26c95076.png)
+
+* 群和 faqs 映射
+
+在 `xxx.ts` 文件和 `xxx.faqs.yml` 文件内部，就到了具体的问答对和群聊的映射了，有如下命名关系： 
+
+<img width="862" alt="3ad0849bcff655f18e867382d9253b3" src="https://user-images.githubusercontent.com/3538629/139772943-e53d73f0-45dd-4198-af47-0f050d259462.png">
+
+即，它们也是要用一样的库的标识。
 
 
 `chatopera.faqs.yml` 文件的格式内容如下：
