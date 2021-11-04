@@ -49,7 +49,7 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 即，它们也是要用一样的库的标识。
 
 
-`chatopera.faqs.yml` 文件的格式内容如下：
+[`chatopera.faqs.yml`](https://github.com/kaiyuanshe/osschat/blob/v0.10/faqs/chatopera.faqs.yml) 文件的格式内容如下：
 
 ![image](https://user-images.githubusercontent.com/3538629/139658637-4164dc5a-daa8-4e98-bc8c-230d772fcada.png)
 
@@ -93,4 +93,5 @@ FAQs 知识库问答就是为在 config-projects 里的 chatroom，就是 `xxx@c
 
 ## References
 
+* [kaiyuanshe/osschat/faqs BOT 知识库](https://github.com/kaiyuanshe/osschat/tree/main/faqs)
 * [If you want to learn how the bot works, just check out Chatbot Skills Metadata](https://github.com/chatopera/chatbot-samples/tree/master/projects/OSSChatBot)
